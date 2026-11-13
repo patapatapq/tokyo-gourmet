@@ -1,6 +1,62 @@
 {
   "weeks": [
     {
+      "generated_at": "2026-11-13T19:10:40.260738+09:00",
+      "week_label": "2026年11月13日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJw4NWZpKNGGARMqOwDWjOm34",
+          "name": "E・A・T GRILL&BAR",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJz8cmn2eJGGAR5YdUGCckud8",
+          "name": "カフェ ampere 本の森ちゅうおう 八丁堀",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJ4Vs7scGIGGAR76Ak8vDs2dk",
+          "name": "割烹馬目 Japanese Restaurant Manome",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJt6GV7tiIGGARVS3sm1EIBQM",
+          "name": "とんかつ すみ田 錦糸町楽天地ビル店",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJkUM2HMSIGGARYPUFFVBGt2c",
+          "name": "初代吉田 亀戸本店",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJq6quklSLGGARQK3WuZ3egpU",
+          "name": "BLACK TERRACE｜グリルレストラン",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJkUAjkIaPGGARcbBvcfH7v70",
+          "name": "烏",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJddG1tqeOGGARVF_Zv3Mc3rY",
+          "name": "炭火焼肉 たん清",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJ7TX-mfaJGGARi1JuxdAU6Zw",
+          "name": "フーフー飯店",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJVVXxiSiJGGARXV_q4obpoWI",
+          "name": "sugahara",
+          "rating": 4.4
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-06T19:00:22.048932+09:00",
       "week_label": "2026年11月6日（金）",
       "restaurants": [

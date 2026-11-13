@@ -1,6 +1,697 @@
 {
   "weeks": [
     {
+      "generated_at": "2026-11-13T19:10:40.260738+09:00",
+      "week_label": "2026年11月13日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJw4NWZpKNGGARMqOwDWjOm34",
+          "name": "E・A・T GRILL&BAR",
+          "rating": 4.3,
+          "user_rating_count": 199,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒151-0051 東京都渋谷区千駄ケ谷４丁目１０−４",
+          "travel_time_minutes": 43,
+          "travel_cost_yen": 380,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約43分（15km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 定休日",
+            "火曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "水曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "木曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "金曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "土曜日: 11時30分～14時00分, 17時00分～22時00分",
+            "日曜日: 11時30分～14時00分, 17時00分～21時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJw4NWZpKNGGARMqOwDWjOm34_0.jpg",
+              "attribution": "E・A・T GRILL&BAR"
+            },
+            {
+              "filename": "ChIJw4NWZpKNGGARMqOwDWjOm34_1.jpg",
+              "attribution": "E・A・T GRILL&BAR"
+            },
+            {
+              "filename": "ChIJw4NWZpKNGGARMqOwDWjOm34_2.jpg",
+              "attribution": "Frank Kato"
+            },
+            {
+              "filename": "ChIJw4NWZpKNGGARMqOwDWjOm34_3.jpg",
+              "attribution": "Chris Brooks"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=9123112416470672178&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6799126,139.70638499999998&travelmode=transit&destination_place_id=ChIJw4NWZpKNGGARMqOwDWjOm34",
+          "website": "https://eat-burger.com/",
+          "phone": "03-6447-2218",
+          "primary_type": "restaurant",
+          "genre": "レストラン",
+          "nearest_station": "北参道駅",
+          "recommended_menu": "ランチで初めて伺いました。1時半ごろでしたので、空いていました。ハンバーガーも美味しそうだし、タコライスも大好きだし、いろいろ迷いましたがケイジャンチキンにトマトサルサ、分厚いハムステーキに目玉焼きをオーダー。出てきたらボリューミーでびっくり。\n\nサルサも、ブロッコリーも、ポテトサラダもお野菜たっぷりでどれもおいしい。...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": null,
+            "debit_card": null,
+            "cash_only": false,
+            "nfc": true
+          }
+        },
+        {
+          "place_id": "ChIJz8cmn2eJGGAR5YdUGCckud8",
+          "name": "カフェ ampere 本の森ちゅうおう 八丁堀",
+          "rating": 4.3,
+          "user_rating_count": 169,
+          "budget_tier": "kosupa",
+          "budget_label": "コスパ重視",
+          "budget_icon": "💰",
+          "budget_morning_lunch": {
+            "tier": "kosupa",
+            "label": "コスパ重視",
+            "icon": "💰"
+          },
+          "budget_dinner": {
+            "tier": "kosupa",
+            "label": "コスパ重視",
+            "icon": "💰"
+          },
+          "price_range": "¥0〜¥1,500",
+          "price_range_dinner": "¥0〜¥3,000",
+          "address": "日本、〒104-0041 東京都中央区新富１丁目１３−１４ 本の森ちゅうおう 1F",
+          "travel_time_minutes": 27,
+          "travel_cost_yen": 270,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約27分（8km）",
+          "reservable": null,
+          "opening_hours": [
+            "月曜日: 9時00分～20時00分",
+            "火曜日: 9時00分～20時00分",
+            "水曜日: 9時00分～20時00分",
+            "木曜日: 9時00分～20時00分",
+            "金曜日: 9時00分～20時00分",
+            "土曜日: 9時00分～20時00分",
+            "日曜日: 9時00分～17時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJz8cmn2eJGGAR5YdUGCckud8_0.jpg",
+              "attribution": "カフェ ampere 本の森ちゅうおう 八丁堀"
+            },
+            {
+              "filename": "ChIJz8cmn2eJGGAR5YdUGCckud8_1.jpg",
+              "attribution": "カフェ ampere 本の森ちゅうおう 八丁堀"
+            },
+            {
+              "filename": "ChIJz8cmn2eJGGAR5YdUGCckud8_2.jpg",
+              "attribution": "シベリウス"
+            },
+            {
+              "filename": "ChIJz8cmn2eJGGAR5YdUGCckud8_3.jpg",
+              "attribution": "NBAソムリエ"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=16120956091479918565&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6737184,139.7757547&travelmode=transit&destination_place_id=ChIJz8cmn2eJGGAR5YdUGCckud8",
+          "website": "https://www.instagram.com/ampere_honnomorichuo/",
+          "phone": "03-6228-3511",
+          "primary_type": "cafe",
+          "genre": "カフェ・喫茶",
+          "nearest_station": "八丁堀駅",
+          "recommended_menu": "八丁堀駅近く、「本の森ちゅうおう」の1階にあるカフェ。ティータイムに利用しました。\n\n大きなガラス窓から緑を眺められ、店内は明るく開放的。テラス席もあり、図書館に併設されたカフェらしい落ち着いた雰囲気です。\n\n今回はチーズケーキ、ジェラート2種類、アイスコーヒー、カフェラテを注文。きれいな焼き色のチーズケーキはコーヒー...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": null,
+            "debit_card": null,
+            "cash_only": false,
+            "nfc": null
+          }
+        },
+        {
+          "place_id": "ChIJ4Vs7scGIGGAR76Ak8vDs2dk",
+          "name": "割烹馬目 Japanese Restaurant Manome",
+          "rating": 4.6,
+          "user_rating_count": 161,
+          "budget_tier": "premium",
+          "budget_label": "高級",
+          "budget_icon": "💰💰💰",
+          "budget_morning_lunch": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "budget_dinner": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "price_range": "¥3,000〜",
+          "price_range_dinner": "¥6,000〜",
+          "address": "日本、〒136-0071 東京都江東区亀戸６丁目３８−８",
+          "travel_time_minutes": 4,
+          "travel_cost_yen": 0,
+          "travel_bicycle_minutes": 1,
+          "travel_summary": "徒歩 4分／自転車 約1分",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 17時00分～22時00分",
+            "火曜日: 17時00分～22時00分",
+            "水曜日: 11時00分～14時00分, 17時00分～22時00分",
+            "木曜日: 11時00分～14時00分, 17時00分～22時00分",
+            "金曜日: 17時00分～22時00分",
+            "土曜日: 11時00分～14時00分, 17時00分～22時00分",
+            "日曜日: 定休日"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJ4Vs7scGIGGAR76Ak8vDs2dk_0.jpg",
+              "attribution": "割烹馬目 Japanese Restaurant Manome"
+            },
+            {
+              "filename": "ChIJ4Vs7scGIGGAR76Ak8vDs2dk_1.jpg",
+              "attribution": "割烹馬目 Japanese Restaurant Manome"
+            },
+            {
+              "filename": "ChIJ4Vs7scGIGGAR76Ak8vDs2dk_2.jpg",
+              "attribution": "Haruka Yoshida"
+            },
+            {
+              "filename": "ChIJ4Vs7scGIGGAR76Ak8vDs2dk_3.jpg",
+              "attribution": "割烹馬目 Japanese Restaurant Manome"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=15697838495775367407&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6951855,139.8313129&travelmode=bicycling&destination_place_id=ChIJ4Vs7scGIGGAR76Ak8vDs2dk",
+          "website": "http://kappoumanome.owst.jp/",
+          "phone": "03-3681-0945",
+          "primary_type": "japanese_restaurant",
+          "genre": "和食店",
+          "nearest_station": "亀戸駅",
+          "recommended_menu": "割烹馬目さんで「鮎の骨抜き体験」に参加しました。\n\n鮎を食べるだけでなく、鮎の呼び名や食文化について教えていただきながらの体験で、とても面白かったです。\n\nそして楽しみにしていた骨抜き！\n教えていただいた通りにやってみると、本当に骨がスーッときれいに抜けて気持ちいい！思わず「おおー！」となりました（笑）\n\n自分で骨抜き...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": true,
+            "cash_only": false,
+            "nfc": null
+          }
+        },
+        {
+          "place_id": "ChIJt6GV7tiIGGARVS3sm1EIBQM",
+          "name": "とんかつ すみ田 錦糸町楽天地ビル店",
+          "rating": 4.1,
+          "user_rating_count": 356,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒130-0022 東京都墨田区江東橋４丁目２７−１４ 東京楽天地プライム館 2F",
+          "travel_time_minutes": 13,
+          "travel_cost_yen": 180,
+          "travel_bicycle_minutes": 8,
+          "travel_summary": "公共交通機関 約13分（2km）／自転車 約8分",
+          "reservable": null,
+          "opening_hours": [
+            "月曜日: 11時00分～22時00分",
+            "火曜日: 11時00分～22時00分",
+            "水曜日: 11時00分～22時00分",
+            "木曜日: 11時00分～22時00分",
+            "金曜日: 11時00分～22時00分",
+            "土曜日: 11時00分～22時00分",
+            "日曜日: 11時00分～22時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJt6GV7tiIGGARVS3sm1EIBQM_0.jpg",
+              "attribution": "とんかつ すみ田 錦糸町楽天地ビル店"
+            },
+            {
+              "filename": "ChIJt6GV7tiIGGARVS3sm1EIBQM_1.jpg",
+              "attribution": "とんかつ すみ田 錦糸町楽天地ビル店"
+            },
+            {
+              "filename": "ChIJt6GV7tiIGGARVS3sm1EIBQM_2.jpg",
+              "attribution": "もり"
+            },
+            {
+              "filename": "ChIJt6GV7tiIGGARVS3sm1EIBQM_3.jpg",
+              "attribution": "のぱぱ"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=217589303598656853&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6963119,139.81566039999998&travelmode=bicycling&destination_place_id=ChIJt6GV7tiIGGARVS3sm1EIBQM",
+          "website": "https://gourmet-kineya.co.jp/brands/sumida/",
+          "phone": "03-5625-3188",
+          "primary_type": "tonkatsu_restaurant",
+          "genre": "とんかつ店",
+          "nearest_station": "錦糸町駅",
+          "recommended_menu": "接客、味、価格…全部において最高では？と思っているとんかつ屋さん。ゴマをゴリゴリするのが好きなのでとんかつ食べたくなったら行くお店です。大変気配りや、店員さんの接客がとても良いお店で安心して行ける。最高。\n巻きカツがとても好き。梅しそ巻美味しい。\nまた行きます。ごちそうさまでした。",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": null,
+            "debit_card": null,
+            "cash_only": false,
+            "nfc": null
+          }
+        },
+        {
+          "place_id": "ChIJkUM2HMSIGGARYPUFFVBGt2c",
+          "name": "初代吉田 亀戸本店",
+          "rating": 4.2,
+          "user_rating_count": 567,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒136-0071 東京都江東区亀戸５丁目１３−６",
+          "travel_time_minutes": 12,
+          "travel_cost_yen": 0,
+          "travel_bicycle_minutes": 4,
+          "travel_summary": "徒歩 12分／自転車 約4分",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 17時00分～23時00分",
+            "火曜日: 17時00分～23時00分",
+            "水曜日: 17時00分～23時00分",
+            "木曜日: 17時00分～23時00分",
+            "金曜日: 17時00分～23時00分",
+            "土曜日: 12時00分～22時00分",
+            "日曜日: 12時00分～22時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJkUM2HMSIGGARYPUFFVBGt2c_0.jpg",
+              "attribution": "Sin Jung"
+            },
+            {
+              "filename": "ChIJkUM2HMSIGGARYPUFFVBGt2c_1.jpg",
+              "attribution": "Kotona Murata"
+            },
+            {
+              "filename": "ChIJkUM2HMSIGGARYPUFFVBGt2c_2.jpg",
+              "attribution": "くぼゆう"
+            },
+            {
+              "filename": "ChIJkUM2HMSIGGARYPUFFVBGt2c_3.jpg",
+              "attribution": "Suna"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=7473519416408667488&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6994875,139.8261691&travelmode=bicycling&destination_place_id=ChIJkUM2HMSIGGARYPUFFVBGt2c",
+          "website": "",
+          "phone": "03-3637-5966",
+          "primary_type": "restaurant",
+          "genre": "レストラン",
+          "nearest_station": "亀戸駅",
+          "recommended_menu": "日曜日16時から予約して行きました！\nその時間でも満席。さすがです。\n4人で行って、ひとり4500円くらいでした。\nお米必須。締めに冷麺もシェアしました。\n友人が吉田のミノが結局1番美味しいといってたので頼みましたがすぐ売り切れになってました！\nおすすめです！",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": null,
+            "debit_card": null,
+            "cash_only": false,
+            "nfc": null
+          }
+        },
+        {
+          "place_id": "ChIJq6quklSLGGARQK3WuZ3egpU",
+          "name": "BLACK TERRACE｜グリルレストラン",
+          "rating": 4.3,
+          "user_rating_count": 229,
+          "budget_tier": "premium",
+          "budget_label": "高級",
+          "budget_icon": "💰💰💰",
+          "budget_morning_lunch": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "budget_dinner": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "price_range": "¥3,000〜",
+          "price_range_dinner": "¥6,000〜",
+          "address": "日本、〒153-0042 東京都目黒区青葉台３丁目１−１２ イーストビル ４F",
+          "travel_time_minutes": 43,
+          "travel_cost_yen": 420,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約43分（18km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 定休日",
+            "火曜日: 12時00分～15時00分, 18時00分～21時00分",
+            "水曜日: 12時00分～15時00分, 18時00分～21時00分",
+            "木曜日: 12時00分～15時00分, 18時00分～21時00分",
+            "金曜日: 12時00分～15時00分, 18時00分～21時00分",
+            "土曜日: 12時00分～15時00分, 18時00分～20時00分",
+            "日曜日: 12時00分～15時00分, 18時00分～20時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJq6quklSLGGARQK3WuZ3egpU_0.jpg",
+              "attribution": "BLACK TERRACE｜グリルレストラン"
+            },
+            {
+              "filename": "ChIJq6quklSLGGARQK3WuZ3egpU_1.jpg",
+              "attribution": "BLACK TERRACE｜グリルレストラン"
+            },
+            {
+              "filename": "ChIJq6quklSLGGARQK3WuZ3egpU_2.jpg",
+              "attribution": "まちゃ"
+            },
+            {
+              "filename": "ChIJq6quklSLGGARQK3WuZ3egpU_3.jpg",
+              "attribution": "BLACK TERRACE｜グリルレストラン"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=10773418027632733504&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6531878,139.6932125&travelmode=transit&destination_place_id=ChIJq6quklSLGGARQK3WuZ3egpU",
+          "website": "http://www.black-terrace.jp/",
+          "phone": "03-6416-3894",
+          "primary_type": "western_restaurant",
+          "genre": "洋食レストラン",
+          "nearest_station": "神泉駅",
+          "recommended_menu": "ペット同伴でランチ利用しました。\n\nお食事はどれも美味しく、ペット用のご飯も種類が多くて嬉しかったです。ペットと一緒に楽しめるお店なのもよかったです。\n\nスタッフの方の接客も丁寧で、店内の雰囲気も素敵でした。\nランチとしては少しお値段が高めかなと思いますが、料理やサービスを考えると納得できる内容でした。\n\nラウンジ席も...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": true,
+            "cash_only": false,
+            "nfc": true
+          }
+        },
+        {
+          "place_id": "ChIJkUAjkIaPGGARcbBvcfH7v70",
+          "name": "烏",
+          "rating": 4.1,
+          "user_rating_count": 128,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒111-0051 東京都台東区蔵前２丁目５−４ 北條ビル １０２",
+          "travel_time_minutes": 25,
+          "travel_cost_yen": 230,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約25分（5km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 17時00分～0時00分",
+            "火曜日: 17時00分～0時00分",
+            "水曜日: 17時00分～0時00分",
+            "木曜日: 17時00分～0時00分",
+            "金曜日: 17時00分～0時00分",
+            "土曜日: 15時00分～0時00分",
+            "日曜日: 15時00分～0時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJkUAjkIaPGGARcbBvcfH7v70_0.jpg",
+              "attribution": "烏"
+            },
+            {
+              "filename": "ChIJkUAjkIaPGGARcbBvcfH7v70_1.jpg",
+              "attribution": "烏"
+            },
+            {
+              "filename": "ChIJkUAjkIaPGGARcbBvcfH7v70_2.jpg",
+              "attribution": "烏"
+            },
+            {
+              "filename": "ChIJkUAjkIaPGGARcbBvcfH7v70_3.jpg",
+              "attribution": "aminotabelog"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=13672924008128950385&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.7030406,139.7911086&travelmode=transit&destination_place_id=ChIJkUAjkIaPGGARcbBvcfH7v70",
+          "website": "https://tabelog.com/tokyo/A1311/A131103/13255841/",
+          "phone": "03-5825-4226",
+          "primary_type": "bistro",
+          "genre": "ビストロ",
+          "nearest_station": "蔵前駅",
+          "recommended_menu": "オシャレな雰囲気でキッチンを眺められるカウンター席もあり、デートにも女子会にもピッタリなお店です。\n\n「ビストロコース」4,800円を注文。\n\n自家製バターがついたパンはおかわり自由✨\nフォカッチャがお気に入りでおかわりももらいました。バターのおかわりは100円だそうです。\n\n前菜盛り合わせは牛すじのトマト煮込み・フリ...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": true,
+            "cash_only": false,
+            "nfc": true
+          }
+        },
+        {
+          "place_id": "ChIJddG1tqeOGGARVF_Zv3Mc3rY",
+          "name": "炭火焼肉 たん清",
+          "rating": 4.3,
+          "user_rating_count": 629,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒101-0022 東京都千代田区神田練塀町４５",
+          "travel_time_minutes": 31,
+          "travel_cost_yen": 240,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約31分（6km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 16時00分～21時30分",
+            "火曜日: 16時00分～21時30分",
+            "水曜日: 16時00分～21時30分",
+            "木曜日: 16時00分～21時30分",
+            "金曜日: 16時00分～21時30分",
+            "土曜日: 14時00分～22時00分",
+            "日曜日: 定休日"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJddG1tqeOGGARVF_Zv3Mc3rY_0.jpg",
+              "attribution": "jpn qc"
+            },
+            {
+              "filename": "ChIJddG1tqeOGGARVF_Zv3Mc3rY_1.jpg",
+              "attribution": "Shigeo NOSHIRO"
+            },
+            {
+              "filename": "ChIJddG1tqeOGGARVF_Zv3Mc3rY_2.jpg",
+              "attribution": "Yasumasa Kumagai"
+            },
+            {
+              "filename": "ChIJddG1tqeOGGARVF_Zv3Mc3rY_3.jpg",
+              "attribution": "Yasumasa Kumagai"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=13177000843198160724&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.7001661,139.7750436&travelmode=transit&destination_place_id=ChIJddG1tqeOGGARVF_Zv3Mc3rY",
+          "website": "http://www.tankiyo.com/top.html",
+          "phone": "03-3258-8321",
+          "primary_type": "yakiniku_restaurant",
+          "genre": "焼肉店",
+          "nearest_station": "秋葉原駅",
+          "recommended_menu": "秋葉原で、まるでステーキのような極厚の牛タンを中心に、ボリュームのある焼肉を楽しみたいなら一度は訪問してほしい、2023年まで4年連続で「焼肉 TOKYO 百名店」に選出されている人気焼肉店。\n\n今回は秋葉原にある「たん清」で食事をいただいた。\n\n店内は昔ながらの焼肉店らしい気取らない雰囲気で、テーブル席を中心としたカ...",
+          "recommended_menu_rating": 5,
+          "payment_methods": null
+        },
+        {
+          "place_id": "ChIJ7TX-mfaJGGARi1JuxdAU6Zw",
+          "name": "フーフー飯店",
+          "rating": 4.2,
+          "user_rating_count": 1518,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒130-0013 東京都墨田区錦糸４丁目１−７",
+          "travel_time_minutes": 14,
+          "travel_cost_yen": 180,
+          "travel_bicycle_minutes": 9,
+          "travel_summary": "公共交通機関 約14分（2km）／自転車 約9分",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 11時00分～23時30分",
+            "火曜日: 11時00分～23時30分",
+            "水曜日: 11時00分～23時30分",
+            "木曜日: 11時00分～23時30分",
+            "金曜日: 11時00分～4時00分",
+            "土曜日: 11時00分～4時00分",
+            "日曜日: 11時00分～23時30分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJ7TX-mfaJGGARi1JuxdAU6Zw_0.jpg",
+              "attribution": "フーフー飯店"
+            },
+            {
+              "filename": "ChIJ7TX-mfaJGGARi1JuxdAU6Zw_1.jpg",
+              "attribution": "フーフー飯店"
+            },
+            {
+              "filename": "ChIJ7TX-mfaJGGARi1JuxdAU6Zw_2.jpg",
+              "attribution": "VOICE3ボイスリー"
+            },
+            {
+              "filename": "ChIJ7TX-mfaJGGARi1JuxdAU6Zw_3.jpg",
+              "attribution": "フーフー飯店"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=11306591226388435595&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.697226,139.8154197&travelmode=bicycling&destination_place_id=ChIJ7TX-mfaJGGARi1JuxdAU6Zw",
+          "website": "https://doteightcompany.co.jp/fu-fu-hanten/",
+          "phone": "03-6658-5120",
+          "primary_type": "chinese_restaurant",
+          "genre": "中華料理店",
+          "nearest_station": "錦糸町駅",
+          "recommended_menu": "2026/8/23\n錦糸町駅近くの町中華のお店に初訪問。\n外観と店内はアジアンテイストで、まるでアジア旅行に来たかのような雰囲気。特に夜間は看板のネオンライトがおしゃれな感じ。\n名物は黒酢酢豚と炒飯らしいので、それをふまえてメニューをオーダーした。\n海老炒飯¥1380\n骨なしスペアリブの黒酢酢豚¥1280\n蒸しパン2個...",
+          "recommended_menu_rating": 4,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": false,
+            "cash_only": false,
+            "nfc": true
+          }
+        },
+        {
+          "place_id": "ChIJVVXxiSiJGGARXV_q4obpoWI",
+          "name": "sugahara",
+          "rating": 4.4,
+          "user_rating_count": 74,
+          "budget_tier": "premium",
+          "budget_label": "高級",
+          "budget_icon": "💰💰💰",
+          "budget_morning_lunch": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "budget_dinner": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "price_range": "¥3,000〜",
+          "price_range_dinner": "¥6,000〜",
+          "address": "日本、〒130-0022 東京都墨田区江東橋２丁目１４−１ 小鹿ビル 2F",
+          "travel_time_minutes": 15,
+          "travel_cost_yen": 180,
+          "travel_bicycle_minutes": 10,
+          "travel_summary": "公共交通機関 約15分（2km）／自転車 約10分",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 定休日",
+            "火曜日: 18時00分～0時00分",
+            "水曜日: 18時00分～0時00分",
+            "木曜日: 18時00分～0時00分",
+            "金曜日: 18時00分～0時00分",
+            "土曜日: 12時00分～15時00分, 18時00分～0時00分",
+            "日曜日: 12時00分～15時00分, 18時00分～0時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJVVXxiSiJGGARXV_q4obpoWI_0.jpg",
+              "attribution": "sugahara"
+            },
+            {
+              "filename": "ChIJVVXxiSiJGGARXV_q4obpoWI_1.jpg",
+              "attribution": "sugahara"
+            },
+            {
+              "filename": "ChIJVVXxiSiJGGARXV_q4obpoWI_2.jpg",
+              "attribution": "sugahara"
+            },
+            {
+              "filename": "ChIJVVXxiSiJGGARXV_q4obpoWI_3.jpg",
+              "attribution": "m mochi"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=7107218452509253469&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6957039,139.81116939999998&travelmode=bicycling&destination_place_id=ChIJVVXxiSiJGGARXV_q4obpoWI",
+          "website": "http://www.sugahara2016.com/",
+          "phone": "03-6659-3654",
+          "primary_type": "italian_restaurant",
+          "genre": "イタリア料理店",
+          "nearest_station": "錦糸町駅",
+          "recommended_menu": "三女の誕生日のお祝いで利用させて貰いました。おまかせコースを頂きましたが前菜からパスタ2種、メインまでどれも素晴らしく美味しかったです。特にフォカッチャはクセになりそう！また料理に合うワインもお勧めして貰いました。",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": null,
+            "cash_only": false,
+            "nfc": false
+          }
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-06T19:00:22.048932+09:00",
       "week_label": "2026年11月6日（金）",
       "restaurants": [
