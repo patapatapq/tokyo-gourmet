@@ -1,6 +1,697 @@
 {
   "weeks": [
     {
+      "generated_at": "2026-11-20T19:39:37.151029+09:00",
+      "week_label": "2026年11月20日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJQZ19DAGJGGAR67Dzz3hvLmc",
+          "name": "Steak House KURATA",
+          "rating": 4.1,
+          "user_rating_count": 638,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒136-0071 東京都江東区亀戸２丁目２４−３ グランズ亀戸",
+          "travel_time_minutes": 12,
+          "travel_cost_yen": 0,
+          "travel_bicycle_minutes": 4,
+          "travel_summary": "徒歩 12分／自転車 約4分",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 18時00分～0時30分",
+            "火曜日: 18時00分～0時30分",
+            "水曜日: 定休日",
+            "木曜日: 18時00分～0時30分",
+            "金曜日: 18時00分～0時30分",
+            "土曜日: 18時00分～0時30分",
+            "日曜日: 18時00分～0時30分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJQZ19DAGJGGAR67Dzz3hvLmc_0.jpg",
+              "attribution": "Steak House KURATA"
+            },
+            {
+              "filename": "ChIJQZ19DAGJGGAR67Dzz3hvLmc_1.jpg",
+              "attribution": "Steak House KURATA"
+            },
+            {
+              "filename": "ChIJQZ19DAGJGGAR67Dzz3hvLmc_2.jpg",
+              "attribution": "ray mond"
+            },
+            {
+              "filename": "ChIJQZ19DAGJGGAR67Dzz3hvLmc_3.jpg",
+              "attribution": "みかど"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=7435002599510880491&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6983694,139.8235813&travelmode=bicycling&destination_place_id=ChIJQZ19DAGJGGAR67Dzz3hvLmc",
+          "website": "https://www.instagram.com/kuratabiriy",
+          "phone": "03-6826-2991",
+          "primary_type": "steak_house",
+          "genre": "ステーキハウス",
+          "nearest_station": "亀戸駅",
+          "recommended_menu": "小さい頃から倉田さんの大ファンで、初めて来店して本人様に会えるなんてとっても嬉しいです。ブラックステーキ頼みました、とっても美味しかった、ハチミツバニラアイスも美味しかったです。サービスもとっても良かった♪\nまた行きたいなぁと思いました",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": true,
+            "cash_only": false,
+            "nfc": true
+          }
+        },
+        {
+          "place_id": "ChIJf0iqKeKJGGARQYVNcI-JNwU",
+          "name": "マザーズキッチン カメイドクロック店",
+          "rating": 4.2,
+          "user_rating_count": 114,
+          "budget_tier": "kosupa",
+          "budget_label": "コスパ重視",
+          "budget_icon": "💰",
+          "budget_morning_lunch": {
+            "tier": "kosupa",
+            "label": "コスパ重視",
+            "icon": "💰"
+          },
+          "budget_dinner": {
+            "tier": "kosupa",
+            "label": "コスパ重視",
+            "icon": "💰"
+          },
+          "price_range": "¥0〜¥1,500",
+          "price_range_dinner": "¥0〜¥3,000",
+          "address": "日本、〒136-0071 東京都江東区亀戸６丁目３１−６ 4F クロック",
+          "travel_time_minutes": 6,
+          "travel_cost_yen": 0,
+          "travel_bicycle_minutes": 2,
+          "travel_summary": "徒歩 6分／自転車 約2分",
+          "reservable": null,
+          "opening_hours": [
+            "月曜日: 10時00分～21時00分",
+            "火曜日: 10時00分～21時00分",
+            "水曜日: 10時00分～21時00分",
+            "木曜日: 10時00分～21時00分",
+            "金曜日: 10時00分～21時00分",
+            "土曜日: 10時00分～21時00分",
+            "日曜日: 10時00分～21時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJf0iqKeKJGGARQYVNcI-JNwU_0.jpg",
+              "attribution": "マザーズキッチン カメイドクロック店"
+            },
+            {
+              "filename": "ChIJf0iqKeKJGGARQYVNcI-JNwU_1.jpg",
+              "attribution": "マザーズキッチン カメイドクロック店"
+            },
+            {
+              "filename": "ChIJf0iqKeKJGGARQYVNcI-JNwU_2.jpg",
+              "attribution": "YUE “Nemo” ZHAO"
+            },
+            {
+              "filename": "ChIJf0iqKeKJGGARQYVNcI-JNwU_3.jpg",
+              "attribution": "みかど"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=375920343066182977&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6959716,139.82925749999998&travelmode=bicycling&destination_place_id=ChIJf0iqKeKJGGARQYVNcI-JNwU",
+          "website": "https://www.dipway.co.jp/",
+          "phone": "03-5875-1017",
+          "primary_type": "indian_restaurant",
+          "genre": "インド料理店",
+          "nearest_station": "亀戸駅",
+          "recommended_menu": "Mother's Kitchenへ行ってきました！接客がとても丁寧で、料理も美味しかったです。個人的にはもう少し味が濃いめだと嬉しかったですが、ナンは香ばしくてモチモチで最高でした！スタッフの皆さんが笑顔で迎えてくれて、とても好印象です。💕🇹🇭",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": null,
+            "debit_card": true,
+            "cash_only": false,
+            "nfc": true
+          }
+        },
+        {
+          "place_id": "ChIJGxnupcOJGGARPXpyNcwGxgU",
+          "name": "ククク 大島3号店",
+          "rating": 4.4,
+          "user_rating_count": 151,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒136-0072 東京都江東区大島５丁目６−１４",
+          "travel_time_minutes": 5,
+          "travel_cost_yen": 0,
+          "travel_bicycle_minutes": 2,
+          "travel_summary": "徒歩 5分／自転車 約2分",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 11時00分～15時30分, 17時00分～22時00分",
+            "火曜日: 11時00分～15時30分, 17時00分～22時00分",
+            "水曜日: 11時00分～15時30分, 17時00分～22時00分",
+            "木曜日: 11時00分～15時30分, 17時00分～22時00分",
+            "金曜日: 11時00分～15時30分, 17時00分～22時00分",
+            "土曜日: 11時00分～23時00分",
+            "日曜日: 11時00分～23時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJGxnupcOJGGARPXpyNcwGxgU_0.jpg",
+              "attribution": "[ククク]韓国料理専門店 大島店"
+            },
+            {
+              "filename": "ChIJGxnupcOJGGARPXpyNcwGxgU_1.jpg",
+              "attribution": "TOMOKO YAMAMOTO (asuka)"
+            },
+            {
+              "filename": "ChIJGxnupcOJGGARPXpyNcwGxgU_2.jpg",
+              "attribution": "Terry K"
+            },
+            {
+              "filename": "ChIJGxnupcOJGGARPXpyNcwGxgU_3.jpg",
+              "attribution": "みかど"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=416027489718139453&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6888466,139.83267139999998&travelmode=bicycling&destination_place_id=ChIJGxnupcOJGGARPXpyNcwGxgU",
+          "website": "",
+          "phone": "03-6868-8200",
+          "primary_type": "korean_restaurant",
+          "genre": "韓国料理店",
+          "nearest_station": "大島駅",
+          "recommended_menu": "お料理がとても美味しくて、大満足でした！\n店員さんも親切で、気持ちよく過ごすことができました。\nぜひまた伺いたいと思います。\n美味しいお料理をありがとうございました！",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": null,
+            "cash_only": false,
+            "nfc": null
+          }
+        },
+        {
+          "place_id": "ChIJa8khddqHGGARk0wTNfh4Gdw",
+          "name": "バー&レストラン プレリュード",
+          "rating": 4.8,
+          "user_rating_count": 52,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒124-0024 東京都葛飾区新小岩２丁目２１−６ JAIRO新小岩 １階",
+          "travel_time_minutes": 25,
+          "travel_cost_yen": 240,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約25分（6km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 11時30分～14時00分, 17時00分～2時00分",
+            "火曜日: 11時30分～14時00分, 17時00分～2時00分",
+            "水曜日: 11時30分～14時00分, 17時00分～2時00分",
+            "木曜日: 11時30分～14時00分, 17時00分～2時00分",
+            "金曜日: 11時30分～14時00分, 17時00分～2時00分",
+            "土曜日: 11時30分～14時00分, 17時00分～2時00分",
+            "日曜日: 11時30分～14時00分, 17時00分～2時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJa8khddqHGGARk0wTNfh4Gdw_0.jpg",
+              "attribution": "バー&レストラン プレリュード"
+            },
+            {
+              "filename": "ChIJa8khddqHGGARk0wTNfh4Gdw_1.jpg",
+              "attribution": "バー&レストラン プレリュード"
+            },
+            {
+              "filename": "ChIJa8khddqHGGARk0wTNfh4Gdw_2.jpg",
+              "attribution": "バー&レストラン プレリュード"
+            },
+            {
+              "filename": "ChIJa8khddqHGGARk0wTNfh4Gdw_3.jpg",
+              "attribution": "バー&レストラン プレリュード"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=15859840570199592083&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.717856499999996,139.8620421&travelmode=transit&destination_place_id=ChIJa8khddqHGGARk0wTNfh4Gdw",
+          "website": "https://res-reserve.com/ja/restaurants/prelude",
+          "phone": "03-4400-7353",
+          "primary_type": "french_restaurant",
+          "genre": "フランス料理店",
+          "nearest_station": "新小岩駅",
+          "recommended_menu": "何度も訪れていますが、毎回期待を裏切らない素晴らしいお店です。料理はどれも丁寧に作られていて、クオリティの高さにいつも感動します。さらに、ペアリングまで付いてこの価格は本当に驚きで、コストパフォーマンスは抜群です。\n\nそして、このお店の魅力は料理だけではありません。お店を切り盛りされているご夫婦との会話も楽しみの一つで...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": true,
+            "cash_only": false,
+            "nfc": null
+          }
+        },
+        {
+          "place_id": "ChIJj1oZxayOGGARav5eUa_vAk0",
+          "name": "Jack37Burger",
+          "rating": 4.5,
+          "user_rating_count": 930,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒103-0001 東京都中央区日本橋小伝馬町１６−１６",
+          "travel_time_minutes": 27,
+          "travel_cost_yen": 230,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約27分（5km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 11時30分～15時30分",
+            "火曜日: 定休日",
+            "水曜日: 11時30分～15時30分, 18時00分～21時30分",
+            "木曜日: 11時30分～15時30分, 18時00分～21時30分",
+            "金曜日: 11時30分～15時30分, 18時00分～21時30分",
+            "土曜日: 11時30分～15時30分, 18時00分～21時30分",
+            "日曜日: 11時30分～15時30分, 18時00分～21時30分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJj1oZxayOGGARav5eUa_vAk0_0.jpg",
+              "attribution": "Jack37Burger"
+            },
+            {
+              "filename": "ChIJj1oZxayOGGARav5eUa_vAk0_1.jpg",
+              "attribution": "Jack37Burger"
+            },
+            {
+              "filename": "ChIJj1oZxayOGGARav5eUa_vAk0_2.jpg",
+              "attribution": "北江神川"
+            },
+            {
+              "filename": "ChIJj1oZxayOGGARav5eUa_vAk0_3.jpg",
+              "attribution": "mayu"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=5549261227137367658&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6921549,139.7799063&travelmode=transit&destination_place_id=ChIJj1oZxayOGGARav5eUa_vAk0",
+          "website": "https://www.instagram.com/jack37burger?igsh=cXh0NXNuMHh3bjc0&utm_source=qr",
+          "phone": "03-6884-1541",
+          "primary_type": "hamburger_restaurant",
+          "genre": "ハンバーガー店",
+          "nearest_station": "小伝馬町駅",
+          "recommended_menu": "バリネスを推してるグルメバーガー屋さん。\nこじんまりだけど、内装も行き過ぎてないアメリカン、テーブルかわいいしサービスもソフトで居心地もいい。\n\nサルサっぽい野菜のピリ辛ソースがたっぷり。\nバンズがもっちり、香ばしい風味。焦げないギリギリまでガリッとパリッ焼かれてておいしい！\n\nパティは肉肉しい！強！うま！\nポテトがカ...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": false,
+            "cash_only": false,
+            "nfc": false
+          }
+        },
+        {
+          "place_id": "ChIJy3jtxV2PGGARARNTmrBQIko",
+          "name": "Series the Sky ソラマチ",
+          "rating": 4.6,
+          "user_rating_count": 222,
+          "budget_tier": "average",
+          "budget_label": "平均的",
+          "budget_icon": "💰💰",
+          "budget_morning_lunch": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "budget_dinner": {
+            "tier": "average",
+            "label": "平均的",
+            "icon": "💰💰"
+          },
+          "price_range": "¥1,500〜¥3,000",
+          "price_range_dinner": "¥3,000〜¥6,000",
+          "address": "日本、〒131-0045 東京都墨田区押上１丁目１−２ 東京ソラマチ 31階",
+          "travel_time_minutes": 19,
+          "travel_cost_yen": 180,
+          "travel_bicycle_minutes": 15,
+          "travel_summary": "公共交通機関 約19分（4km）／自転車 約15分",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 11時00分～15時00分, 17時00分～22時00分",
+            "火曜日: 11時00分～15時00分, 17時00分～22時00分",
+            "水曜日: 11時00分～15時00分, 17時00分～22時00分",
+            "木曜日: 11時00分～15時00分, 17時00分～22時00分",
+            "金曜日: 11時00分～15時00分, 17時00分～22時00分",
+            "土曜日: 11時00分～15時00分, 17時00分～22時00分",
+            "日曜日: 11時00分～15時00分, 17時00分～22時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJy3jtxV2PGGARARNTmrBQIko_0.jpg",
+              "attribution": "Series the Sky ソラマチ"
+            },
+            {
+              "filename": "ChIJy3jtxV2PGGARARNTmrBQIko_1.jpg",
+              "attribution": "Series the Sky ソラマチ"
+            },
+            {
+              "filename": "ChIJy3jtxV2PGGARARNTmrBQIko_2.jpg",
+              "attribution": "Hiroshi"
+            },
+            {
+              "filename": "ChIJy3jtxV2PGGARARNTmrBQIko_3.jpg",
+              "attribution": "あずみ"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=5341920827448431361&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.7103568,139.8127889&travelmode=bicycling&destination_place_id=ChIJy3jtxV2PGGARARNTmrBQIko",
+          "website": "https://shop.gyro.holdings/detail/sub729/",
+          "phone": "03-6658-8444",
+          "primary_type": "buffet_restaurant",
+          "genre": "ビュッフェ レストラン",
+          "nearest_station": "押上駅(スカイツリー前)",
+          "recommended_menu": "東京スカイツリー横31階Series the Sky」へ。\n\n押上駅東京ソラマチの高層階にあり、\n窓の向こうに広がる夜景を眺めながら食事を楽しめる\nお店となります。\n\n店内は落ち着いたシックな雰囲気で、\n特別な日のディナーにもぴったりです(^ ^)\n\nコース料理もありますが、\nなんと高級店に中々無い\n食べ放題、飲み放題...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": false,
+            "cash_only": false,
+            "nfc": false
+          }
+        },
+        {
+          "place_id": "ChIJ93tEPRmJGGAR7KAQ-3vOuX4",
+          "name": "心らん",
+          "rating": 4.2,
+          "user_rating_count": 97,
+          "budget_tier": "kosupa",
+          "budget_label": "コスパ重視",
+          "budget_icon": "💰",
+          "budget_morning_lunch": {
+            "tier": "kosupa",
+            "label": "コスパ重視",
+            "icon": "💰"
+          },
+          "budget_dinner": {
+            "tier": "kosupa",
+            "label": "コスパ重視",
+            "icon": "💰"
+          },
+          "price_range": "¥0〜¥1,500",
+          "price_range_dinner": "¥0〜¥3,000",
+          "address": "日本、〒135-0022 東京都江東区三好４丁目９−８ 第２伊藤ビル",
+          "travel_time_minutes": 18,
+          "travel_cost_yen": 180,
+          "travel_bicycle_minutes": 15,
+          "travel_summary": "公共交通機関 約18分（4km）／自転車 約15分",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 11時30分～14時30分, 17時30分～20時00分",
+            "火曜日: 11時30分～14時30分",
+            "水曜日: 定休日",
+            "木曜日: 11時30分～14時30分, 17時30分～20時00分",
+            "金曜日: 11時30分～14時30分, 17時30分～20時00分",
+            "土曜日: 11時30分～14時30分, 17時30分～20時00分",
+            "日曜日: 11時30分～14時30分, 17時30分～20時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJ93tEPRmJGGAR7KAQ-3vOuX4_0.jpg",
+              "attribution": "sandy tai"
+            },
+            {
+              "filename": "ChIJ93tEPRmJGGAR7KAQ-3vOuX4_1.jpg",
+              "attribution": "Goro Kuma"
+            },
+            {
+              "filename": "ChIJ93tEPRmJGGAR7KAQ-3vOuX4_2.jpg",
+              "attribution": "温泉太郎"
+            },
+            {
+              "filename": "ChIJ93tEPRmJGGAR7KAQ-3vOuX4_3.jpg",
+              "attribution": "ゆっ子"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=9131556751358861548&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.681329399999996,139.80753679999998&travelmode=bicycling&destination_place_id=ChIJ93tEPRmJGGAR7KAQ-3vOuX4",
+          "website": "http://www.fukagawa-shinran.com/",
+          "phone": "03-5875-8793",
+          "primary_type": "japanese_restaurant",
+          "genre": "和食店",
+          "nearest_station": "菊川駅",
+          "recommended_menu": "東京メトロや都営大江戸線の清澄白河駅B2出口から徒歩約10分の「心らん」へ土曜の昼の11:50頃に1人で行って来ました♪\n\n店内は薄暗いながらも上質で席の構成は以下でしたね。\n\n・入って右側カウンター6席\n・入って左側2人テーブル席5(4〜8人席可能)\n\n一番手前のテーブル席に案内され、店内BGMは無しでかなり静かでし...",
+          "recommended_menu_rating": 5,
+          "payment_methods": null
+        },
+        {
+          "place_id": "ChIJs0G0dSGJGGAR5zTeXQb07ow",
+          "name": "bouquet",
+          "rating": 4.3,
+          "user_rating_count": 161,
+          "budget_tier": "kosupa",
+          "budget_label": "コスパ重視",
+          "budget_icon": "💰",
+          "budget_morning_lunch": {
+            "tier": "kosupa",
+            "label": "コスパ重視",
+            "icon": "💰"
+          },
+          "budget_dinner": {
+            "tier": "kosupa",
+            "label": "コスパ重視",
+            "icon": "💰"
+          },
+          "price_range": "¥0〜¥1,500",
+          "price_range_dinner": "¥0〜¥3,000",
+          "address": "日本、〒103-0004 東京都中央区東日本橋３丁目９−１１ FETビル 1階",
+          "travel_time_minutes": 26,
+          "travel_cost_yen": 230,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約26分（5km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 定休日",
+            "火曜日: 定休日",
+            "水曜日: 7時00分～19時00分",
+            "木曜日: 7時00分～19時00分",
+            "金曜日: 7時00分～19時00分",
+            "土曜日: 7時00分～19時00分",
+            "日曜日: 7時00分～19時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJs0G0dSGJGGAR5zTeXQb07ow_0.jpg",
+              "attribution": "Hisashi T"
+            },
+            {
+              "filename": "ChIJs0G0dSGJGGAR5zTeXQb07ow_1.jpg",
+              "attribution": "bouquet"
+            },
+            {
+              "filename": "ChIJs0G0dSGJGGAR5zTeXQb07ow_2.jpg",
+              "attribution": "笑顔"
+            },
+            {
+              "filename": "ChIJs0G0dSGJGGAR5zTeXQb07ow_3.jpg",
+              "attribution": "Excursions Japan"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=10155322517948871911&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.692129699999995,139.7840675&travelmode=transit&destination_place_id=ChIJs0G0dSGJGGAR5zTeXQb07ow",
+          "website": "https://instagram.com/__bouquet___",
+          "phone": "03-4363-0438",
+          "primary_type": "restaurant",
+          "genre": "レストラン",
+          "nearest_station": "東日本橋駅",
+          "recommended_menu": "2026年7月3度目の訪問\n前回売り切れていたフレンチトーストをいただきました　こちらも素晴らしかった　甘すぎず　ブルーベリーのコンポートでしょうか？美味しい甘すぎないソースが乗っていてフロマージュブランだと思うのですが添えられたチーズもメイプルシロップもとても美味しかったので完食です　笑\n\n2026年6月2度目の訪問...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": true,
+            "cash_only": false,
+            "nfc": true
+          }
+        },
+        {
+          "place_id": "ChIJOeXbmI2PGGARAeIkhGUBsFY",
+          "name": "MOTORA",
+          "rating": 4.6,
+          "user_rating_count": 163,
+          "budget_tier": "premium",
+          "budget_label": "高級",
+          "budget_icon": "💰💰💰",
+          "budget_morning_lunch": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "budget_dinner": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "price_range": "¥3,000〜",
+          "price_range_dinner": "¥6,000〜",
+          "address": "日本、〒120-0034 東京都足立区千住３丁目２１ フィオーレ北千住 １F",
+          "travel_time_minutes": 30,
+          "travel_cost_yen": 320,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約30分（12km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "火曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "水曜日: 定休日",
+            "木曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "金曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "土曜日: 11時30分～14時00分, 18時00分～22時00分",
+            "日曜日: 11時30分～14時00分, 18時00分～22時00分"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJOeXbmI2PGGARAeIkhGUBsFY_0.jpg",
+              "attribution": "MOTORA"
+            },
+            {
+              "filename": "ChIJOeXbmI2PGGARAeIkhGUBsFY_1.jpg",
+              "attribution": "MOTORA"
+            },
+            {
+              "filename": "ChIJOeXbmI2PGGARAeIkhGUBsFY_2.jpg",
+              "attribution": "KOHEI.JAPAN7"
+            },
+            {
+              "filename": "ChIJOeXbmI2PGGARAeIkhGUBsFY_3.jpg",
+              "attribution": "かきぴぃ"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=6246494218683212289&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.752645699999995,139.8025592&travelmode=transit&destination_place_id=ChIJOeXbmI2PGGARAeIkhGUBsFY",
+          "website": "http://www.motora.tokyo/",
+          "phone": "03-5284-7711",
+          "primary_type": "italian_restaurant",
+          "genre": "イタリア料理店",
+          "nearest_station": "北千住駅",
+          "recommended_menu": "一皿ごとに季節を感じられる\n素敵なランチコース。\n\n柏の農園から届いた冬野菜、\n山利のしらすとカブ、あんこうとブロッコリー、そしてメインには岩中ポーク。\n\n食材の組み合わせがとても美しく、ひと皿運ばれてくるたびに「次は何だろう？」と楽しみになります。\n\n特に印象に残ったのは、デザートのチョコレートと牛蒡。\n牛蒡をデザー...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": false,
+            "cash_only": false,
+            "nfc": false
+          }
+        },
+        {
+          "place_id": "ChIJy4r41VGJGGARluZJY2JlBBs",
+          "name": "人形町 伊勢利 フレンチ ランチ/ディナー",
+          "rating": 4.5,
+          "user_rating_count": 132,
+          "budget_tier": "premium",
+          "budget_label": "高級",
+          "budget_icon": "💰💰💰",
+          "budget_morning_lunch": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "budget_dinner": {
+            "tier": "premium",
+            "label": "高級",
+            "icon": "💰💰💰"
+          },
+          "price_range": "¥3,000〜",
+          "price_range_dinner": "¥6,000〜",
+          "address": "日本、〒103-0013 東京都中央区日本橋人形町２丁目６−１０ フレンチ 人形町",
+          "travel_time_minutes": 26,
+          "travel_cost_yen": 230,
+          "travel_bicycle_minutes": null,
+          "travel_summary": "公共交通機関 約26分（6km）",
+          "reservable": true,
+          "opening_hours": [
+            "月曜日: 11時30分～14時00分, 17時30分～22時30分",
+            "火曜日: 11時30分～14時00分, 17時30分～22時30分",
+            "水曜日: 11時30分～14時00分, 17時30分～22時30分",
+            "木曜日: 11時30分～14時00分, 17時30分～22時30分",
+            "金曜日: 11時30分～14時00分, 17時30分～22時30分",
+            "土曜日: 11時30分～14時00分, 17時30分～22時30分",
+            "日曜日: 定休日"
+          ],
+          "photos": [
+            {
+              "filename": "ChIJy4r41VGJGGARluZJY2JlBBs_0.jpg",
+              "attribution": "人形町 伊勢利 フレンチ ランチ/ディナー"
+            },
+            {
+              "filename": "ChIJy4r41VGJGGARluZJY2JlBBs_1.jpg",
+              "attribution": "人形町 伊勢利 フレンチ ランチ/ディナー"
+            },
+            {
+              "filename": "ChIJy4r41VGJGGARluZJY2JlBBs_2.jpg",
+              "attribution": "乙名丹次郎"
+            },
+            {
+              "filename": "ChIJy4r41VGJGGARluZJY2JlBBs_3.jpg",
+              "attribution": "乙名丹次郎"
+            }
+          ],
+          "google_maps_url": "https://maps.google.com/?cid=1946792412177884822&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+          "route_url": "https://www.google.com/maps/dir/?api=1&origin=35.692555,139.831743&destination=35.6861491,139.78307669999998&travelmode=transit&destination_place_id=ChIJy4r41VGJGGARluZJY2JlBBs",
+          "website": "https://res-reserve.com/ja/restaurants/resreserve",
+          "phone": "03-6667-0030",
+          "primary_type": "french_restaurant",
+          "genre": "フランス料理店",
+          "nearest_station": "人形町駅",
+          "recommended_menu": "いい記念日になりました。\n有難うございました。\n美味しかった。\n幸せです。\n\n【2026.10】\n娘が二十歳に。\n誕生日にコースを人形町 伊勢利さんで。\n\n前から行きたくて。\n小伝馬町のお店で、焼菓子を頂いていたのですが。\nついに機会が。\n\n予約して。\nランチ。\n\nいい雰囲気のお店です。\nスパークリングワインから。\n\n...",
+          "recommended_menu_rating": 5,
+          "payment_methods": {
+            "credit_card": true,
+            "debit_card": true,
+            "cash_only": false,
+            "nfc": null
+          }
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-13T19:10:40.260738+09:00",
       "week_label": "2026年11月13日（金）",
       "restaurants": [

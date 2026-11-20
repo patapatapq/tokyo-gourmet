@@ -1,6 +1,62 @@
 {
   "weeks": [
     {
+      "generated_at": "2026-11-20T19:39:37.151029+09:00",
+      "week_label": "2026年11月20日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJQZ19DAGJGGAR67Dzz3hvLmc",
+          "name": "Steak House KURATA",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJf0iqKeKJGGARQYVNcI-JNwU",
+          "name": "マザーズキッチン カメイドクロック店",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJGxnupcOJGGARPXpyNcwGxgU",
+          "name": "ククク 大島3号店",
+          "rating": 4.4
+        },
+        {
+          "place_id": "ChIJa8khddqHGGARk0wTNfh4Gdw",
+          "name": "バー&レストラン プレリュード",
+          "rating": 4.8
+        },
+        {
+          "place_id": "ChIJj1oZxayOGGARav5eUa_vAk0",
+          "name": "Jack37Burger",
+          "rating": 4.5
+        },
+        {
+          "place_id": "ChIJy3jtxV2PGGARARNTmrBQIko",
+          "name": "Series the Sky ソラマチ",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJ93tEPRmJGGAR7KAQ-3vOuX4",
+          "name": "心らん",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJs0G0dSGJGGAR5zTeXQb07ow",
+          "name": "bouquet",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJOeXbmI2PGGARAeIkhGUBsFY",
+          "name": "MOTORA",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJy4r41VGJGGARluZJY2JlBBs",
+          "name": "人形町 伊勢利 フレンチ ランチ/ディナー",
+          "rating": 4.5
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-13T19:10:40.260738+09:00",
       "week_label": "2026年11月13日（金）",
       "restaurants": [
