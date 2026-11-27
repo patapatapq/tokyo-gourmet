@@ -1,6 +1,62 @@
 {
   "weeks": [
     {
+      "generated_at": "2026-11-27T20:30:39.874309+09:00",
+      "week_label": "2026年11月27日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJAVBcenGLGGAR80J5LmnrJ54",
+          "name": "THE UPPER",
+          "rating": 4
+        },
+        {
+          "place_id": "ChIJO49BYWGMGGARZ6YETEjibow",
+          "name": "季節料理 根本",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJOS0IKiiJGGARmOaiez6hqSM",
+          "name": "サイゴン マジェスティック",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJ28H9SuiIGGARIsTiN2cvDfA",
+          "name": "はりくやまく",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJG1RWSSudGGARnUr4llf6ogM",
+          "name": "ごはんや輔（ごはんやたすく）",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJU9WFnNGIGGARFQf725hBDLo",
+          "name": "イタリアーノラ・ステラ",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJ9Q3qRACHGGAR9HWIJkP7cbY",
+          "name": "ラクナウィ ファミリーレストラン",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJ3S5-AymJGGARwMNXpQHKJMA",
+          "name": "簾",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJZ_NJQbuJGGAR9EIt35WCxVQ",
+          "name": "cafe&wine Philip",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJ0RAe3CSPGGARiZ17am8I_nQ",
+          "name": "インド料理レストラン ロシャニー 東向島駅前",
+          "rating": 4.8
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-20T19:39:37.151029+09:00",
       "week_label": "2026年11月20日（金）",
       "restaurants": [
