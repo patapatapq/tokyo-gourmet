@@ -1,6 +1,62 @@
 {
   "weeks": [
     {
+      "generated_at": "2026-12-04T22:44:50.555393+09:00",
+      "week_label": "2026年12月4日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJxfcJ_OuIGGARc9y40fMB6Zs",
+          "name": "炭火焼鳥 大門",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJudbgAFyPGGARgqnwAEomL6A",
+          "name": "国丸食堂とアカネコ",
+          "rating": 4.5
+        },
+        {
+          "place_id": "ChIJYf3xPmWHGGARkd8JgOJlOIs",
+          "name": "ほてい尊",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJKaxAUcSIGGARXmRCobPk6wc",
+          "name": "魚々楽",
+          "rating": 4
+        },
+        {
+          "place_id": "ChIJTbVDTMWIGGARh73CCkPjtYA",
+          "name": "ienomi バル日和 ビストロ 亀戸",
+          "rating": 4
+        },
+        {
+          "place_id": "ChIJD0QFEgCJGGARP8n8llHMz-0",
+          "name": "中華料理 湘悦 亀戸店",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJvXICViSJGGAR3DG2lIOsqEI",
+          "name": "フルバリ",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJ2zmld4-EImAR3zAtijRWY_k",
+          "name": "お食事処 い志い",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJi38phlmJGGARRMq1STbrlQ0",
+          "name": "中華そばと酒 彩華",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJWbIWGR6HImARDv9x2QbkjTs",
+          "name": "貝殻亭",
+          "rating": 4.4
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-27T20:30:39.874309+09:00",
       "week_label": "2026年11月27日（金）",
       "restaurants": [
