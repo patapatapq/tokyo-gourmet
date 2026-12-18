@@ -1,6 +1,62 @@
 {
   "weeks": [
     {
+      "generated_at": "2026-12-18T17:57:27.930575+09:00",
+      "week_label": "2026年12月18日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJkwDaxf6LGGAR099fEcJTt1I",
+          "name": "Dining & Bar TENQOO ダイニング&バー テンクウ",
+          "rating": 4.4
+        },
+        {
+          "place_id": "ChIJfUYMdAaJGGARxmivZ2JTrSo",
+          "name": "ワインアンドダイニング チェルキオ 木場店",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJXchZIQCJGGARNNW4Y-RiRdE",
+          "name": "ヒマラヤキッチン",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJ-8DLdrmSGGARUCpy3qVn2tc",
+          "name": "富士ロック｜ランチ ディナー",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJ9Tat8daOGGARl8xLDlb8_ew",
+          "name": "PAOPAO 東京ソラマチ店",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJBW-7kdiIGGARaVXBpCfK3Cw",
+          "name": "創作鉄板 粉者東京",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJyeO7vtaIGGARB9p20H99SIU",
+          "name": "やき鳥信玄東京本店",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJBQkIx9ONGGARUR_W5TmYYlU",
+          "name": "お食事処 谷中 大使館",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJSbgs_1uLGGARZd1nbZKH7gc",
+          "name": "札幌成吉思汗 「しろくま」 新橋外堀通り店",
+          "rating": 4.4
+        },
+        {
+          "place_id": "ChIJPSynKOGHGGARySxwc_6jZ7I",
+          "name": "ioriさ藤",
+          "rating": 4.4
+        }
+      ]
+    },
+    {
       "generated_at": "2026-12-12T03:46:14.807997+09:00",
       "week_label": "2026年12月12日（土）",
       "restaurants": [

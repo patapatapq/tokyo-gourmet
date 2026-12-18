@@ -116,11 +116,11 @@
     "cached_at": "2026-11-20T19:38:57.983458+09:00"
   },
   "ChIJ05HYsuqOGGARky_87UjNmqA": {
-    "travel_time_minutes": 31,
+    "travel_time_minutes": 32,
     "travel_cost_yen": 240,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約31分（6km）",
-    "cached_at": "2026-09-18T16:39:46.013213+09:00"
+    "travel_summary": "公共交通機関 約32分（6km）",
+    "cached_at": "2026-12-18T17:56:55.329809+09:00"
   },
   "ChIJLcqIWoWHGGARdEYcuxqxlio": {
     "travel_time_minutes": 34,
@@ -141,14 +141,14 @@
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 2,
     "travel_summary": "徒歩 6分／自転車 約2分",
-    "cached_at": "2026-09-18T16:39:44.682763+09:00"
+    "cached_at": "2026-12-18T17:56:54.999600+09:00"
   },
   "ChIJrTU4UpOIGGAR_euX2iH9cZk": {
     "travel_time_minutes": 5,
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 2,
     "travel_summary": "徒歩 5分／自転車 約2分",
-    "cached_at": "2026-09-18T16:39:44.476910+09:00"
+    "cached_at": "2026-12-18T17:56:54.154665+09:00"
   },
   "ChIJs3HleimPGGARIyymF8gYKhc": {
     "travel_time_minutes": 16,
@@ -177,11 +177,11 @@
     "cached_at": "2026-05-22T15:36:35.190081+09:00"
   },
   "ChIJc6a-b_6PGGARiXxoLij1pxQ": {
-    "travel_time_minutes": 25,
+    "travel_time_minutes": 26,
     "travel_cost_yen": 230,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約25分（5km）",
-    "cached_at": "2026-09-18T16:39:45.336894+09:00"
+    "travel_summary": "公共交通機関 約26分（5km）",
+    "cached_at": "2026-12-18T17:56:54.795338+09:00"
   },
   "ChIJu4zxdh2PGGARqMhcH_5Kl10": {
     "travel_time_minutes": 27,
@@ -656,11 +656,11 @@
     "cached_at": "2026-11-20T19:39:03.553613+09:00"
   },
   "ChIJBQkIx9ONGGARUR_W5TmYYlU": {
-    "travel_time_minutes": 46,
-    "travel_cost_yen": 290,
+    "travel_time_minutes": 45,
+    "travel_cost_yen": 280,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約46分（9km）",
-    "cached_at": "2026-09-18T16:39:54.119294+09:00"
+    "travel_summary": "公共交通機関 約45分（9km）",
+    "cached_at": "2026-12-18T17:56:56.767777+09:00"
   },
   "ChIJwYgMs_aJGGARKmKmXMlnJOQ": {
     "travel_time_minutes": 32,
@@ -671,10 +671,10 @@
   },
   "ChIJBV4myl2JGGAR04FUgWr6uIU": {
     "travel_time_minutes": 27,
-    "travel_cost_yen": 260,
+    "travel_cost_yen": 270,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約27分（7km）",
-    "cached_at": "2026-09-11T16:31:48.232563+09:00"
+    "travel_summary": "公共交通機関 約27分（8km）",
+    "cached_at": "2026-12-18T17:56:56.460596+09:00"
   },
   "ChIJ-edYvHyHGGARWdN6S7WfJEE": {
     "travel_time_minutes": 31,
@@ -943,7 +943,7 @@
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 3,
     "travel_summary": "徒歩 9分／自転車 約3分",
-    "cached_at": "2026-09-18T16:39:55.883605+09:00"
+    "cached_at": "2026-12-18T17:56:57.287802+09:00"
   },
   "ChIJw17m_8aIGGARLeLO_r9qcsY": {
     "travel_time_minutes": 11,
@@ -1087,11 +1087,11 @@
     "cached_at": "2026-10-30T18:08:30.098217+09:00"
   },
   "ChIJ7-vHVwCNGGARe7ig5wdWH1k": {
-    "travel_time_minutes": 42,
+    "travel_time_minutes": 43,
     "travel_cost_yen": 410,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約42分（18km）",
-    "cached_at": "2026-09-18T16:40:00.926098+09:00"
+    "travel_summary": "公共交通機関 約43分（18km）",
+    "cached_at": "2026-12-18T17:57:01.932664+09:00"
   },
   "ChIJ59cVBdmIGGAR_l8BncHU1xk": {
     "travel_time_minutes": 17,
@@ -1222,7 +1222,7 @@
     "travel_cost_yen": 240,
     "travel_bicycle_minutes": null,
     "travel_summary": "公共交通機関 約30分（6km）",
-    "cached_at": "2026-08-21T12:39:56.097601+09:00"
+    "cached_at": "2026-12-18T17:57:02.515453+09:00"
   },
   "ChIJkSjf4OmJGGARrnAZHiBiz50": {
     "travel_time_minutes": 29,
@@ -1333,7 +1333,7 @@
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 5,
     "travel_summary": "徒歩 17分／自転車 約5分",
-    "cached_at": "2026-09-18T16:39:56.932983+09:00"
+    "cached_at": "2026-12-18T17:56:58.648666+09:00"
   },
   "ChIJTZH_vyeJGGARKGDiUDQTWr0": {
     "travel_time_minutes": 13,
@@ -1386,7 +1386,7 @@
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 6,
     "travel_summary": "徒歩 18分／自転車 約6分",
-    "cached_at": "2026-09-18T16:39:57.460116+09:00"
+    "cached_at": "2026-12-18T17:57:00.161166+09:00"
   },
   "ChIJOS0IKiiJGGARmOaiez6hqSM": {
     "travel_time_minutes": 14,
@@ -1460,7 +1460,7 @@
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 6,
     "travel_summary": "徒歩 18分／自転車 約6分",
-    "cached_at": "2026-09-18T16:39:58.599708+09:00"
+    "cached_at": "2026-12-18T17:56:59.157748+09:00"
   },
   "ChIJp8bfgGiJGGARe2vAgn7ukeU": {
     "travel_time_minutes": 13,
@@ -1484,11 +1484,11 @@
     "cached_at": "2026-11-20T19:39:11.604831+09:00"
   },
   "ChIJd_05ruSLGGARpUZLC9YfbVw": {
-    "travel_time_minutes": 41,
+    "travel_time_minutes": 42,
     "travel_cost_yen": 410,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約41分（18km）",
-    "cached_at": "2026-09-18T16:39:59.434952+09:00"
+    "travel_summary": "公共交通機関 約42分（18km）",
+    "cached_at": "2026-12-18T17:56:59.456869+09:00"
   },
   "ChIJ4wvr4cl9GGARHHdtiR-_uuc": {
     "travel_time_minutes": 34,
@@ -1634,11 +1634,11 @@
     "cached_at": "2026-11-27T20:30:18.114503+09:00"
   },
   "ChIJO85w7gCJGGAR78_wBNugkog": {
-    "travel_time_minutes": 23,
+    "travel_time_minutes": 24,
     "travel_cost_yen": 180,
-    "travel_bicycle_minutes": 19,
-    "travel_summary": "公共交通機関 約23分（5km）／自転車 約19分",
-    "cached_at": "2026-09-18T16:39:59.121334+09:00"
+    "travel_bicycle_minutes": 18,
+    "travel_summary": "公共交通機関 約24分（4km）／自転車 約18分",
+    "cached_at": "2026-12-18T17:56:59.951209+09:00"
   },
   "ChIJl3AT-w2JGGAROL3LYs0wozA": {
     "travel_time_minutes": 26,
@@ -1767,11 +1767,11 @@
     "cached_at": "2026-02-18T00:53:02.813742+09:00"
   },
   "ChIJZU4-QqqdGGARnFBILyRJwxQ": {
-    "travel_time_minutes": 73,
-    "travel_cost_yen": 640,
+    "travel_time_minutes": 68,
+    "travel_cost_yen": 610,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約73分（39km）",
-    "cached_at": "2026-09-18T16:40:02.864102+09:00"
+    "travel_summary": "公共交通機関 約68分（36km）",
+    "cached_at": "2026-12-18T17:57:04.610820+09:00"
   },
   "ChIJHSR6Gw_pImARxW_vtTK4-vM": {
     "travel_time_minutes": 105,
@@ -1976,18 +1976,18 @@
     "cached_at": "2026-11-20T19:39:10.729558+09:00"
   },
   "ChIJTfRrfMiLGGARbxA93sULxOA": {
-    "travel_time_minutes": 35,
+    "travel_time_minutes": 36,
     "travel_cost_yen": 340,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約35分（13km）",
-    "cached_at": "2026-08-21T12:39:52.919932+09:00"
+    "travel_summary": "公共交通機関 約36分（13km）",
+    "cached_at": "2026-12-18T17:57:00.447141+09:00"
   },
   "ChIJq6qqateIGGAROSEf7sxwhE4": {
     "travel_time_minutes": 17,
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 5,
     "travel_summary": "徒歩 17分／自転車 約5分",
-    "cached_at": "2026-09-18T16:39:59.641255+09:00"
+    "cached_at": "2026-12-18T17:56:59.663214+09:00"
   },
   "ChIJ8eYQAJWOGGARiCU8Kr9sG9s": {
     "travel_time_minutes": 30,
@@ -2228,7 +2228,7 @@
     "travel_cost_yen": 260,
     "travel_bicycle_minutes": null,
     "travel_summary": "公共交通機関 約28分（7km）",
-    "cached_at": "2026-09-04T16:27:46.977881+09:00"
+    "cached_at": "2026-12-18T17:56:55.833747+09:00"
   },
   "ChIJL1VuAL-IGGAR4g5UscgQrzA": {
     "travel_time_minutes": 16,
@@ -2482,11 +2482,11 @@
     "cached_at": "2026-09-04T16:27:47.913566+09:00"
   },
   "ChIJXf4E1PZNPWAR4IfW46X4UH8": {
-    "travel_time_minutes": 161,
+    "travel_time_minutes": 162,
     "travel_cost_yen": 1310,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約161分（106km）",
-    "cached_at": "2026-09-18T16:40:02.218364+09:00"
+    "travel_summary": "公共交通機関 約162分（106km）",
+    "cached_at": "2026-12-18T17:57:02.823036+09:00"
   },
   "ChIJLVBS2W_pImARMuftZM1FgJM": {
     "travel_time_minutes": 107,
@@ -2774,14 +2774,14 @@
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 2,
     "travel_summary": "徒歩 6分／自転車 約2分",
-    "cached_at": "2026-09-18T16:39:55.676931+09:00"
+    "cached_at": "2026-12-18T17:56:57.758751+09:00"
   },
   "ChIJb-BYzd-IGGARAgIhWQSeT4M": {
-    "travel_time_minutes": 13,
+    "travel_time_minutes": 17,
     "travel_cost_yen": 180,
-    "travel_bicycle_minutes": 10,
-    "travel_summary": "公共交通機関 約13分（2km）／自転車 約10分",
-    "cached_at": "2026-09-18T16:39:56.520095+09:00"
+    "travel_bicycle_minutes": 12,
+    "travel_summary": "公共交通機関 約17分（3km）／自転車 約12分",
+    "cached_at": "2026-12-18T17:56:58.441376+09:00"
   },
   "ChIJA7oH4N6HGGARDeJlZCqKaxM": {
     "travel_time_minutes": 21,
@@ -2811,11 +2811,11 @@
     "cached_at": "2026-10-16T16:34:48.136540+09:00"
   },
   "ChIJPSynKOGHGGARySxwc_6jZ7I": {
-    "travel_time_minutes": 25,
-    "travel_cost_yen": 240,
+    "travel_time_minutes": 23,
+    "travel_cost_yen": 250,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約25分（6km）",
-    "cached_at": "2026-08-21T12:39:51.982545+09:00"
+    "travel_summary": "公共交通機関 約23分（7km）",
+    "cached_at": "2026-12-18T17:57:00.728077+09:00"
   },
   "ChIJ3WEIs96NGGAR4oO9nvssiUw": {
     "travel_time_minutes": 38,
@@ -2835,7 +2835,7 @@
     "travel_cost_yen": 180,
     "travel_bicycle_minutes": 16,
     "travel_summary": "公共交通機関 約20分（4km）／自転車 約16分",
-    "cached_at": "2026-09-18T16:40:01.887106+09:00"
+    "cached_at": "2026-12-18T17:57:03.113807+09:00"
   },
   "ChIJY81dd3zzGGARUhdHewUJeO8": {
     "travel_time_minutes": 55,
@@ -3126,7 +3126,7 @@
   },
   "station:35.7098,139.8098": {
     "name": "とうきょうスカイツリー駅",
-    "cached_at": "2026-04-17T14:20:19.820521+09:00"
+    "cached_at": "2026-12-18T17:57:16.888312+09:00"
   },
   "station:35.7311,139.7152": {
     "name": "池袋駅",
@@ -3224,7 +3224,7 @@
   },
   "station:35.6933,139.8146": {
     "name": "錦糸町駅",
-    "cached_at": "2026-05-08T14:20:41.775146+09:00"
+    "cached_at": "2026-12-18T17:57:19.205248+09:00"
   },
   "station:35.6708,139.8573": {
     "name": "西葛西駅",
@@ -3240,7 +3240,7 @@
   },
   "station:35.6692,139.805": {
     "name": "木場駅",
-    "cached_at": "2026-05-08T14:20:53.273276+09:00"
+    "cached_at": "2026-12-18T17:57:10.569688+09:00"
   },
   "ChIJ8SOql2ftGGARc7TYTY7XsJs": {
     "travel_time_minutes": 63,
@@ -3453,7 +3453,7 @@
   },
   "station:35.7263,139.7659": {
     "name": "千駄木駅",
-    "cached_at": "2026-09-18T16:40:28.276023+09:00"
+    "cached_at": "2026-12-18T17:57:23.093199+09:00"
   },
   "station:35.6906,139.8264": {
     "name": "西大島駅",
@@ -3665,11 +3665,11 @@
     "cached_at": "2026-09-11T16:31:46.483359+09:00"
   },
   "ChIJZRL3p-SbImAR0s_OhWO49uk": {
-    "travel_time_minutes": 78,
+    "travel_time_minutes": 80,
     "travel_cost_yen": 730,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約78分（48km）",
-    "cached_at": "2026-09-11T16:31:46.996203+09:00"
+    "travel_summary": "公共交通機関 約80分（48km）",
+    "cached_at": "2026-12-18T17:56:56.147941+09:00"
   },
   "ChIJ2w0l6CWJGGARXPiJvKhPHmE": {
     "travel_time_minutes": 7,
@@ -3697,7 +3697,7 @@
     "travel_cost_yen": 0,
     "travel_bicycle_minutes": 2,
     "travel_summary": "徒歩 6分／自転車 約2分",
-    "cached_at": "2026-09-11T16:31:49.560130+09:00"
+    "cached_at": "2026-12-18T17:56:57.509835+09:00"
   },
   "ChIJd6kOtsOIGGAR5RZRP6-jOtc": {
     "travel_time_minutes": 6,
@@ -3824,11 +3824,11 @@
     "cached_at": "2026-09-25T17:15:03.438206+09:00"
   },
   "ChIJh_qh_laPGGARAxf7EuhQtFU": {
-    "travel_time_minutes": 8,
+    "travel_time_minutes": 9,
     "travel_cost_yen": 180,
     "travel_bicycle_minutes": 7,
-    "travel_summary": "公共交通機関 約8分（2km）／自転車 約7分",
-    "cached_at": "2026-09-18T16:39:44.271938+09:00"
+    "travel_summary": "公共交通機関 約9分（2km）／自転車 約7分",
+    "cached_at": "2026-12-18T17:56:54.497229+09:00"
   },
   "ChIJW0vo7tiIGGARp4d7siNRUss": {
     "travel_time_minutes": 18,
@@ -3856,7 +3856,7 @@
     "travel_cost_yen": 180,
     "travel_bicycle_minutes": 11,
     "travel_summary": "公共交通機関 約15分（3km）／自転車 約11分",
-    "cached_at": "2026-09-18T16:39:58.088765+09:00"
+    "cached_at": "2026-12-18T17:56:58.948535+09:00"
   },
   "ChIJay9FCiqPGGAR8ojNRkGpazw": {
     "travel_time_minutes": 16,
@@ -3891,7 +3891,7 @@
     "travel_cost_yen": 300,
     "travel_bicycle_minutes": null,
     "travel_summary": "公共交通機関 約32分（10km）",
-    "cached_at": "2026-09-18T16:40:03.504849+09:00"
+    "cached_at": "2026-12-18T17:57:03.403899+09:00"
   },
   "station:35.6992,139.8135": {
     "name": "錦糸町駅",
@@ -4385,7 +4385,7 @@
   },
   "station:35.6873,139.816": {
     "name": "住吉駅",
-    "cached_at": "2026-09-04T16:28:00.361381+09:00"
+    "cached_at": "2026-12-18T17:57:12.764456+09:00"
   },
   "station:35.6957,139.8272": {
     "name": "亀戸駅",
@@ -4433,32 +4433,32 @@
     "cached_at": "2026-09-11T16:32:17.596979+09:00"
   },
   "ChIJAQCBkMmIGGAR4Tq68PilJZk": {
-    "travel_time_minutes": 10,
+    "travel_time_minutes": 11,
     "travel_cost_yen": 180,
     "travel_bicycle_minutes": 9,
-    "travel_summary": "公共交通機関 約10分（2km）／自転車 約9分",
-    "cached_at": "2026-09-18T16:39:56.195639+09:00"
+    "travel_summary": "公共交通機関 約11分（2km）／自転車 約9分",
+    "cached_at": "2026-12-18T17:56:58.037002+09:00"
   },
   "ChIJxfl-IGyNGGARwRKZe69ay2g": {
-    "travel_time_minutes": 29,
+    "travel_time_minutes": 30,
     "travel_cost_yen": 290,
     "travel_bicycle_minutes": null,
-    "travel_summary": "公共交通機関 約29分（9km）",
-    "cached_at": "2026-09-18T16:39:59.971193+09:00"
+    "travel_summary": "公共交通機関 約30分（9km）",
+    "cached_at": "2026-12-18T17:57:01.630019+09:00"
   },
   "ChIJz8cmn2eJGGAR5YdUGCckud8": {
     "travel_time_minutes": 27,
     "travel_cost_yen": 270,
     "travel_bicycle_minutes": null,
     "travel_summary": "公共交通機関 約27分（8km）",
-    "cached_at": "2026-09-18T16:40:00.296356+09:00"
+    "cached_at": "2026-12-18T17:57:01.338891+09:00"
   },
   "ChIJG5ho8ieJGGARx-0WzP_0AeI": {
     "travel_time_minutes": 13,
     "travel_cost_yen": 180,
-    "travel_bicycle_minutes": 8,
-    "travel_summary": "公共交通機関 約13分（2km）／自転車 約8分",
-    "cached_at": "2026-09-18T16:40:00.615240+09:00"
+    "travel_bicycle_minutes": 9,
+    "travel_summary": "公共交通機関 約13分（2km）／自転車 約9分",
+    "cached_at": "2026-12-18T17:57:02.213265+09:00"
   },
   "ChIJlSzT1caOGGAR1XWIYePnYGQ": {
     "travel_time_minutes": 33,
@@ -4472,7 +4472,7 @@
     "travel_cost_yen": 240,
     "travel_bicycle_minutes": null,
     "travel_summary": "公共交通機関 約31分（6km）",
-    "cached_at": "2026-09-18T16:40:02.533812+09:00"
+    "cached_at": "2026-12-18T17:57:03.735408+09:00"
   },
   "ChIJO49BYWGMGGARZ6YETEjibow": {
     "travel_time_minutes": 36,
@@ -4491,7 +4491,7 @@
   },
   "station:35.7012,139.8179": {
     "name": "錦糸町駅",
-    "cached_at": "2026-09-18T16:40:25.426300+09:00"
+    "cached_at": "2026-12-18T17:57:21.111679+09:00"
   },
   "station:35.7125,139.8111": {
     "name": "とうきょうスカイツリー駅",
@@ -5095,5 +5095,70 @@
   "station:35.6894,139.8294": {
     "name": "西大島駅",
     "cached_at": "2026-12-12T03:46:14.500764+09:00"
+  },
+  "ChIJQ2BuBMWIGGARUgfo7JIdyVs": {
+    "travel_time_minutes": 11,
+    "travel_cost_yen": 0,
+    "travel_bicycle_minutes": 3,
+    "travel_summary": "徒歩 11分／自転車 約3分",
+    "cached_at": "2026-12-18T17:56:55.553825+09:00"
+  },
+  "ChIJvSEHCoabImARz3sobdJwzTM": {
+    "travel_time_minutes": 75,
+    "travel_cost_yen": 720,
+    "travel_bicycle_minutes": null,
+    "travel_summary": "公共交通機関 約75分（47km）",
+    "cached_at": "2026-12-18T17:56:57.072843+09:00"
+  },
+  "ChIJAQARIwSMGGARuyCsJqgLx6k": {
+    "travel_time_minutes": 31,
+    "travel_cost_yen": 290,
+    "travel_bicycle_minutes": null,
+    "travel_summary": "公共交通機関 約31分（9km）",
+    "cached_at": "2026-12-18T17:57:01.030829+09:00"
+  },
+  "ChIJjxTZ05xzAHwR2yUxpXUdnko": {
+    "travel_time_minutes": 18593,
+    "travel_cost_yen": null,
+    "travel_bicycle_minutes": null,
+    "travel_summary": "推定 18593分（直線6197.7km）",
+    "cached_at": "2026-12-18T17:57:04.017154+09:00"
+  },
+  "ChIJ2aVt781tAHwRgseWVzPI_IM": {
+    "travel_time_minutes": 18591,
+    "travel_cost_yen": null,
+    "travel_bicycle_minutes": null,
+    "travel_summary": "推定 18591分（直線6197.2km）",
+    "cached_at": "2026-12-18T17:57:04.301388+09:00"
+  },
+  "ChIJe-vSI5NtAHwRp2_oP9QkMYM": {
+    "travel_time_minutes": 18591,
+    "travel_cost_yen": null,
+    "travel_bicycle_minutes": null,
+    "travel_summary": "推定 18591分（直線6197.2km）",
+    "cached_at": "2026-12-18T17:57:04.889130+09:00"
+  },
+  "ChIJEWsAWDMayUwRQPiLFOWhYdk": {
+    "travel_time_minutes": 31147,
+    "travel_cost_yen": null,
+    "travel_bicycle_minutes": null,
+    "travel_summary": "推定 31147分（直線10382.3km）",
+    "cached_at": "2026-12-18T17:57:05.180518+09:00"
+  },
+  "station:35.6838,139.7683": {
+    "name": "東京駅",
+    "cached_at": "2026-12-18T17:57:07.571851+09:00"
+  },
+  "station:35.7491,139.7042": {
+    "name": "大山駅",
+    "cached_at": "2026-12-18T17:57:14.970076+09:00"
+  },
+  "station:35.6681,139.7572": {
+    "name": "新橋駅",
+    "cached_at": "2026-12-18T17:57:25.415598+09:00"
+  },
+  "station:35.6656,139.8592": {
+    "name": "西葛西駅",
+    "cached_at": "2026-12-18T17:57:27.625191+09:00"
   }
 }
