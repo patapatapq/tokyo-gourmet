@@ -1,6 +1,62 @@
 {
   "weeks": [
     {
+      "generated_at": "2026-12-25T18:37:43.944245+09:00",
+      "week_label": "2026年12月25日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJBV4myl2JGGAR04FUgWr6uIU",
+          "name": "お食事処 いち",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJddG1tqeOGGARVF_Zv3Mc3rY",
+          "name": "炭火焼肉 たん清",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJQZ19DAGJGGAR67Dzz3hvLmc",
+          "name": "Steak House KURATA",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJc6a-b_6PGGARiXxoLij1pxQ",
+          "name": "カフェ・レストラン Paradise Poke 蔵前駅前店",
+          "rating": 4.8
+        },
+        {
+          "place_id": "ChIJYSWY1paLGGARaOPhWgz1IAU",
+          "name": "おまかせ寿司 すしのすけ",
+          "rating": 4.5
+        },
+        {
+          "place_id": "ChIJKcCksE-FImARNvt161R7taE",
+          "name": "むさしの森珈琲 千葉駅前店",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJV4XLJemLGGARjVJDE4eqPGw",
+          "name": "銀座 やまの辺 江戸中華",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJF-rgXKaJGGARzORMOWFKw3o",
+          "name": "タイレストランバンプー【BANG PU】",
+          "rating": 4.4
+        },
+        {
+          "place_id": "ChIJzWzHo1mJGGARD6i_9uTSqUQ",
+          "name": "la radice",
+          "rating": 4.4
+        },
+        {
+          "place_id": "ChIJUW7G-8CIGGAR_1tnVlIAJ5I",
+          "name": "創作中華 秀荘",
+          "rating": 4.1
+        }
+      ]
+    },
+    {
       "generated_at": "2026-12-18T17:57:27.930575+09:00",
       "week_label": "2026年12月18日（金）",
       "restaurants": [
