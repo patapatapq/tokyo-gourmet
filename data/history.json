@@ -1,6 +1,62 @@
 {
   "weeks": [
     {
+      "generated_at": "2027-01-01T19:24:05.274855+09:00",
+      "week_label": "2027年1月1日（金）",
+      "restaurants": [
+        {
+          "place_id": "ChIJBws-dEqJGGAR1bRziw4hV6I",
+          "name": "ちゃんこ割烹 大内",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJX-Xo1kmJGGARupXVPdkxkD4",
+          "name": "鮨 さの夢",
+          "rating": 4.6
+        },
+        {
+          "place_id": "ChIJWf24PgCPGGARKFswkqSNXPE",
+          "name": "カフェ 寛味堂",
+          "rating": 4.1
+        },
+        {
+          "place_id": "ChIJzdpASoaJGGARr-NotXeT-Ug",
+          "name": "ボンベイチャウパティ",
+          "rating": 4.5
+        },
+        {
+          "place_id": "ChIJJY1TaJSIGGARQHDW-wR-VM4",
+          "name": "味の仕事屋ゆばせいwithあこのありが豆腐",
+          "rating": 4.5
+        },
+        {
+          "place_id": "ChIJlSzT1caOGGAR1XWIYePnYGQ",
+          "name": "浅草花月堂 雷門店",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJs2DgsZqIGGAR5dnUWe7QOn4",
+          "name": "キッチン・ヒイラギ",
+          "rating": 4.2
+        },
+        {
+          "place_id": "ChIJ8zKOv8OIGGARL0VJWSFTKHc",
+          "name": "シエル",
+          "rating": 4.3
+        },
+        {
+          "place_id": "ChIJ05HYsuqOGGARky_87UjNmqA",
+          "name": "タイレストラン イサーン",
+          "rating": 4
+        },
+        {
+          "place_id": "ChIJd6kOtsOIGGARdKJZ62irNjU",
+          "name": "トーン・ハー（５５５）",
+          "rating": 4.3
+        }
+      ]
+    },
+    {
       "generated_at": "2026-12-25T18:37:43.944245+09:00",
       "week_label": "2026年12月25日（金）",
       "restaurants": [
